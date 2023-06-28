@@ -1,4 +1,4 @@
-_Morning Bean is an entirely fictitious entity. Any resemblances to real people, places, or objects are purely coincidental. _
+_Morning Bean is an entirely fictitious entity. Any resemblances to real people, places, or objects are purely coincidental._
 
 Here are images of the program.
 
